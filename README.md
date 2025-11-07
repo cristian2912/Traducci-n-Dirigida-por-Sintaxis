@@ -1,1 +1,1 @@
-# Traducci-n-Dirigida-por-Sintaxis
+# Traducción Dirigida por Sintaxis
